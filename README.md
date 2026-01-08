@@ -12,7 +12,7 @@
 <br>
 
 
-- 🌱 I’m currently learning **ASP .NET**
+- 🌱 I’m currently learning **Full-Stack .NET**
   
 - 📫 How to reach me **mohammedhamdi726@gmail.com**
   
