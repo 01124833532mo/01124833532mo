@@ -12,7 +12,7 @@
 <br>
 
 
-- 🌱 I’m currently learning **Full-Stack .NET**
+- 🌱 I’m currently learning **Full-Stack .NET & Angular ,With Gen-Ai**
   
 - 📫 How to reach me **mohammedhamdi726@gmail.com**
   
