@@ -18,7 +18,7 @@
   
 - 💬 Ask me about **C#, ASP.NET Core, REST APIs, MVC, EF Core, and SQL Server.**
   
-- 💬 My Cv **[Click My Resume](https://drive.google.com/file/d/1-A5Uf38fCtuOYMAsRaIRkMUytVxl-Z-O/view?usp=drive_link)**
+- 💬 My Cv **[Click My Resume](https://drive.google.com/file/d/1fckRrryny5MFelckNxEoUqdoqfPCtAZt/view)**
   
 
 <br>
